@@ -1,0 +1,128 @@
+[
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "moto",
+      "model": "TC max",
+      "page": 1,
+      "has_price": true,
+      "price_ar": 21000000,
+      "source_file": "VMoto Brochure E-moto.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle TC max (e-moto VMoto, brochure 2026 page 1). RAYIM BUILDING Ankorondrano 101 Antananarivo +261 38 07 792 80 vmotosoco@designauto.mg E-MOTO 95 Km/h Vitesse maximale 5100 W / 7 CV Puissance max du moteur 90 Km Autonomie 70 Km/h Vitesse maximale 4500 W / 6 CV Puissance max du moteur 140 Km Autonomie Prix 21.000 .000 Ariary. Prix exact: 21 000 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "moto",
+      "model": "TS x",
+      "page": 1,
+      "has_price": true,
+      "price_ar": 13000000,
+      "source_file": "VMoto Brochure E-moto.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle TS x (e-moto VMoto, brochure 2026 page 1). Prix 13.000 .000 Ariary. Prix exact: 13 000 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "moto",
+      "model": "TC PRO",
+      "page": 2,
+      "has_price": true,
+      "price_ar": 22900000,
+      "source_file": "VMoto Brochure E-moto.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle TC PRO (e-moto VMoto, brochure 2026 page 2). OFFERTE MAINTENANCE ou 120.000Km GARANTIE 90 Km/h Vitesse maximale 5200 W / 7 CV Puissance max du moteur 120 Km Autonomie 90 Km/h Vitesse maximale 8000 W / 11 CV Puissance max du moteur 100 Km Autonomie 90 Km/h Vitesse maximale 5200 W / 7 CV Puissance max du moteur 120 Km Autonomie 120 Km/h Vitesse maximale 14.400 W / 20CV Puissance max du moteur 180 Km Autonomie Prix 22.900 .000 Ariary. Prix exact: 22 900 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "moto",
+      "model": "TS PRO",
+      "page": 2,
+      "has_price": true,
+      "price_ar": 22900000,
+      "source_file": "VMoto Brochure E-moto.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle TS PRO (e-moto VMoto, brochure 2026 page 2). Prix 22.900 .000 Ariary. Prix exact: 22 900 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "moto",
+      "model": "OFF-R",
+      "page": 2,
+      "has_price": true,
+      "price_ar": 29000000,
+      "source_file": "VMoto Brochure E-moto.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle OFF-R (e-moto VMoto, brochure 2026 page 2). Prix 29.000 .000 Ariary. Prix exact: 29 000 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "moto",
+      "model": "Stash",
+      "page": 2,
+      "has_price": true,
+      "price_ar": 31000000,
+      "source_file": "VMoto Brochure E-moto.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle Stash (e-moto VMoto, brochure 2026 page 2). Prix 31.000 .000 Ariary. Prix exact: 31 000 000 Ariary."
+  }
+]

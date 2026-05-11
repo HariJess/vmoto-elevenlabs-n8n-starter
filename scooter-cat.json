@@ -1,0 +1,149 @@
+[
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "scooter",
+      "model": "CU mini",
+      "page": 1,
+      "has_price": true,
+      "price_ar": 8300000,
+      "source_file": "VMoto Brochure E-scooter.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle CU mini (e-scooter VMoto, brochure 2026 page 1). 55 Km/h Vitesse maximale 2300 W / 3 CV Puissance max du moteur 65 Km Autonomie Prix 8.300 .000 Ariary. Prix exact: 8 300 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "scooter",
+      "model": "CU X PRO",
+      "page": 1,
+      "has_price": true,
+      "price_ar": 10800000,
+      "source_file": "VMoto Brochure E-scooter.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle CU X PRO (e-scooter VMoto, brochure 2026 page 1). Prix 10.800 .000 Ariary. Prix exact: 10 800 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "scooter",
+      "model": "Citi",
+      "page": 2,
+      "has_price": true,
+      "price_ar": 14100000,
+      "source_file": "VMoto Brochure E-scooter.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle Citi (e-scooter VMoto, brochure 2026 page 2). 45 Km/h Vitesse maximale 600 W / 1 CV Puissance max du moteur 40 Km Autonomie E-SCOOter RAYIM BUILDING Ankorondrano 101 Antananarivo +261 38 07 792 80 vmotosoco@designauto.mg OFFERTE MAINTENANCE ou 120.000Km GARANTIE 105 Km/h Vitesse maximale 8000 W / 11 CV Puissance max du moteur 100 Km Autonomie Prix 14.100 .000 Ariary. Prix exact: 14 100 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "scooter",
+      "model": "VS1",
+      "page": 2,
+      "has_price": true,
+      "price_ar": 19900000,
+      "source_file": "VMoto Brochure E-scooter.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle VS1 (e-scooter VMoto, brochure 2026 page 2). Prix 19.900 .000 Ariary. Prix exact: 19 900 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "scooter",
+      "model": "VS3",
+      "page": 2,
+      "has_price": true,
+      "price_ar": 25000000,
+      "source_file": "VMoto Brochure E-scooter.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle VS3 (e-scooter VMoto, brochure 2026 page 2). Prix 25.000 .000 Ariary. Prix exact: 25 000 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "scooter",
+      "model": "CPX PRO",
+      "page": 2,
+      "has_price": true,
+      "price_ar": 25000000,
+      "source_file": "VMoto Brochure E-scooter.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle CPX PRO (e-scooter VMoto, brochure 2026 page 2). Prix 25.000 .000 Ariary. Prix exact: 25 000 000 Ariary."
+  },
+  {
+    "metadata": {
+      "source": "blob",
+      "blobType": "text/plain",
+      "loc": {
+        "lines": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      "doc_type": "brochure",
+      "category": "scooter",
+      "model": "CPX Explorer",
+      "page": 2,
+      "has_price": true,
+      "price_ar": 26200000,
+      "source_file": "VMoto Brochure E-scooter.pdf",
+      "brand": "VMoto"
+    },
+    "pageContent": "Modèle CPX Explorer (e-scooter VMoto, brochure 2026 page 2). Prix 26.200 .000 Ariary. Prix exact: 26 200 000 Ariary."
+  }
+]

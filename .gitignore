@@ -1,0 +1,20 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.vercel
+.idea
+.vscode
+
+# Claude AI
+.claude/
+
+# Next.js build output
+.next/
+
+# TypeScript incremental build cache
+*.tsbuildinfo
