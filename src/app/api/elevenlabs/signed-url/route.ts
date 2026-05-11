@@ -13,9 +13,11 @@ export const dynamic = "force-dynamic";
 export async function GET() {
   let apiKey: string;
   let agentId: string;
+  let branchId: string | null;
   try {
     apiKey = serverEnv.elevenLabs.apiKey();
     agentId = serverEnv.elevenLabs.agentId();
+    branchId = serverEnv.elevenLabs.branchId();
   } catch (err) {
     return NextResponse.json(
       { error: (err as Error).message },
@@ -24,8 +26,11 @@ export async function GET() {
   }
 
   try {
+    const params = new URLSearchParams({ agent_id: agentId });
+    if (branchId) params.set("branch_id", branchId);
+
     const upstream = await fetch(
-      `https://api.elevenlabs.io/v1/convai/conversation/get-signed-url?agent_id=${encodeURIComponent(agentId)}`,
+      `https://api.elevenlabs.io/v1/convai/conversation/get-signed-url?${params.toString()}`,
       {
         method: "GET",
         headers: { "xi-api-key": apiKey },
