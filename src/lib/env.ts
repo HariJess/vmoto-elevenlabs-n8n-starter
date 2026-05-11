@@ -21,8 +21,6 @@ export const serverEnv = {
   elevenLabs: {
     apiKey: () => required("ELEVENLABS_API_KEY", process.env.ELEVENLABS_API_KEY),
     agentId: () => required("ELEVENLABS_AGENT_ID", process.env.ELEVENLABS_AGENT_ID),
-    /** Optional — pin the conversation to a specific (unpublished) agent branch. */
-    branchId: (): string | null => process.env.ELEVENLABS_BRANCH_ID?.trim() || null,
   },
 };
 
