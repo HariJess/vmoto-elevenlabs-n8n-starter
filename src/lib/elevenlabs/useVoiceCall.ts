@@ -26,6 +26,44 @@ interface ConversationCtor {
   startSession: (opts: Record<string, unknown>) => Promise<ConversationInstance>;
 }
 
+interface DisconnectDetails {
+  reason: "user" | "agent" | "error";
+  message?: string;
+  closeCode?: number;
+  closeReason?: string;
+}
+
+const DEV = process.env.NODE_ENV !== "production";
+
+function diagnoseDisconnect(d: DisconnectDetails): string {
+  const code = d.closeCode;
+  const text = d.closeReason ?? d.message;
+
+  if (code === 1008 || code === 4001 || code === 4003) {
+    return "Authentication refused by ElevenLabs. Check that your API key is valid and that the agent's authentication setting matches the flow you're using.";
+  }
+  if (code === 1011) {
+    return "The agent crashed on start. The most common cause is a misconfigured tool/webhook — e.g. an n8n URL that ElevenLabs cannot reach (localhost, wrong path, auth missing).";
+  }
+  if (code === 1006) {
+    return "The connection dropped abnormally before the agent could respond. Check your network and the agent's tools/webhooks.";
+  }
+  if (d.reason === "agent") {
+    return `The agent closed the connection${text ? `: ${text}` : ""}${code ? ` (code ${code})` : ""}.`;
+  }
+  return text ?? "The voice session ended unexpectedly.";
+}
+
+function humanizeStartError(raw: string): string {
+  if (/Permission|NotAllowed|denied/i.test(raw)) {
+    return "Microphone permission is required to start a call.";
+  }
+  if (/WebSocket.*(CLOSING|CLOSED)/i.test(raw)) {
+    return "The ElevenLabs agent closed the connection before it could speak. Most common cause: an agent tool (n8n webhook) that isn't reachable from ElevenLabs' servers. Open your agent in the ElevenLabs dashboard and verify every tool URL is publicly reachable (no localhost, no private VPN).";
+  }
+  return raw;
+}
+
 /**
  * Thin wrapper around @elevenlabs/client's Conversation API.
  * - Asks the browser for mic permission
@@ -113,15 +151,23 @@ export function useVoiceCall(): UseVoiceCallReturn {
       const conversation = await Conversation.startSession({
         ...sessionOpts,
         onConnect: () => {
+          if (DEV) console.log("[ElevenLabs] connected");
           setStatus("connected");
           setStartedAt(Date.now());
         },
-        onDisconnect: () => {
+        onDisconnect: (details: DisconnectDetails) => {
+          if (DEV) console.log("[ElevenLabs] disconnect", details);
+          if (details?.reason && details.reason !== "user") {
+            setError(diagnoseDisconnect(details));
+            setStatus("error");
+          } else {
+            setStatus("idle");
+          }
           cleanup();
-          setStatus("idle");
         },
-        onError: (err: unknown) => {
-          setError(err instanceof Error ? err.message : "Voice session error.");
+        onError: (message: string, context?: unknown) => {
+          if (DEV) console.error("[ElevenLabs] error", message, context);
+          setError(message || "Voice session error.");
           setStatus("error");
         },
         onModeChange: (m: { mode?: string }) => {
@@ -133,14 +179,10 @@ export function useVoiceCall(): UseVoiceCallReturn {
 
       convoRef.current = conversation;
     } catch (err) {
-      const msg =
+      const raw =
         err instanceof Error ? err.message : "Could not start the voice session.";
-      // Normalize the common mic-permission denial message.
-      const friendly =
-        /Permission|NotAllowed|denied/i.test(msg)
-          ? "Microphone permission is required to start a call."
-          : msg;
-      setError(friendly);
+      if (DEV) console.error("[ElevenLabs] start failed", err);
+      setError(humanizeStartError(raw));
       setStatus("error");
       cleanup();
     }
