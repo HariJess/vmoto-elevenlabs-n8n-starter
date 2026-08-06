@@ -10,9 +10,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "VMOTO Voice",
-  description: "Premium voice calling experience powered by VMOTO, Claude and Kokoro.",
-  applicationName: "VMOTO Voice",
+  title: "Ache",
+  description: "Assistant vocal — powered by Claude and Kokoro.",
+  applicationName: "Ache",
   icons: { icon: "/favicon.svg" },
 };
 

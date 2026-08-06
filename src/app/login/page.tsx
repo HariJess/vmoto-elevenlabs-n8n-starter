@@ -78,7 +78,7 @@ export default function LoginPage() {
             <p className="mt-2 text-sm text-white/55">
               {mode === "signin"
                 ? "Sign in to start a voice session."
-                : "Get instant access to the VMOTO voice assistant."}
+                : "Get instant access to Ache, the voice assistant."}
             </p>
           </div>
 
@@ -115,7 +115,7 @@ export default function LoginPage() {
               type="email"
               name="email"
               autoComplete="email"
-              placeholder="you@vmoto.com"
+              placeholder="you@example.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               disabled={!configured || busy !== null}
@@ -153,7 +153,7 @@ export default function LoginPage() {
           </form>
 
           <p className="mt-6 text-center text-xs text-white/45">
-            {mode === "signin" ? "New to VMOTO?" : "Already have an account?"}{" "}
+            {mode === "signin" ? "New here?" : "Already have an account?"}{" "}
             <button
               type="button"
               className="font-medium text-brand-200 transition hover:text-white"

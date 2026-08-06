@@ -14,5 +14,5 @@ export default function HomePage() {
     else if (status === "unauthenticated") router.replace("/login");
   }, [status, router]);
 
-  return <LoadingScreen label="Preparing VMOTO Voice…" />;
+  return <LoadingScreen label="Preparing Ache…" />;
 }

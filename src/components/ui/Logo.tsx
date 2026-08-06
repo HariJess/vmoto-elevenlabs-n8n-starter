@@ -11,7 +11,7 @@ export function Logo({ className, withWordmark = true }: { className?: string; w
       </span>
       {withWordmark ? (
         <span className="text-[15px] font-semibold tracking-[0.18em] text-white/90">
-          VMOTO<span className="text-white/40">·VOICE</span>
+          ACHE<span className="text-white/40">·VOICE</span>
         </span>
       ) : null}
     </div>

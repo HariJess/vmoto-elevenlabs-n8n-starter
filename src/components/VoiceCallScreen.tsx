@@ -37,7 +37,7 @@ function StatusPill({
       case "connected":
         return {
           dot: "bg-emerald-300",
-          label: mode === "speaking" ? "VMOTO is speaking" : "Listening to you",
+          label: mode === "speaking" ? "Ache is speaking" : "Listening to you",
         };
       default:
         return { dot: "bg-white/30", label: "" };
@@ -92,7 +92,7 @@ export function VoiceCallScreen() {
         </h1>
         <p className="mx-auto mt-2 max-w-sm text-sm text-white/55">
           {isLive
-            ? "You're live with the VMOTO assistant. Speak naturally — it listens and responds in real time."
+            ? "You're live with Ache. Speak naturally — it listens and responds in real time."
             : "Tap the call button below to start a private voice session."}
         </p>
         <div className="mt-5 flex justify-center">
