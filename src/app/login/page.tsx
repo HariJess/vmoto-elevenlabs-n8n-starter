@@ -168,7 +168,7 @@ export default function LoginPage() {
         </div>
 
         <p className="mt-6 text-center text-[11px] text-white/30">
-          Protected by Firebase Authentication. Audio handled by ElevenLabs.
+          Protected by Firebase Authentication. Voice powered by Claude + Kokoro.
         </p>
       </div>
     </main>

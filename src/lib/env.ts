@@ -14,13 +14,22 @@ export const publicEnv = {
     messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID ?? "",
     appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID ?? "",
   },
-  elevenLabsPublicAgentId: process.env.NEXT_PUBLIC_ELEVENLABS_AGENT_ID ?? "",
 };
 
 export const serverEnv = {
-  elevenLabs: {
-    apiKey: () => required("ELEVENLABS_API_KEY", process.env.ELEVENLABS_API_KEY),
-    agentId: () => required("ELEVENLABS_AGENT_ID", process.env.ELEVENLABS_AGENT_ID),
+  anthropic: {
+    apiKey: () => required("ANTHROPIC_API_KEY", process.env.ANTHROPIC_API_KEY),
+    model: () => process.env.ANTHROPIC_MODEL ?? "claude-sonnet-4-6",
+  },
+  huggingface: {
+    // Accepts either a full URL ("https://user-space.hf.space") or a Space ID ("User/space-name").
+    // @gradio/client resolves both.
+    kokoroSpace: () =>
+      required(
+        "HF_KOKORO_SPACE",
+        process.env.HF_KOKORO_SPACE ?? process.env.HF_SPACE_ID ?? process.env.HF_SPACE_URL
+      ),
+    token: () => process.env.HF_API_TOKEN ?? "",
   },
 };
 

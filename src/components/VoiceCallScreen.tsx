@@ -14,7 +14,7 @@ import {
   PhoneIcon,
   SparkIcon,
 } from "@/components/icons";
-import { useVoiceCall } from "@/lib/elevenlabs/useVoiceCall";
+import { useVoiceCall } from "@/lib/voice/useVoiceCall";
 import { useAuth } from "@/lib/firebase/auth-context";
 
 function StatusPill({
@@ -138,7 +138,7 @@ export function VoiceCallScreen() {
               <CallTimer startedAt={call.startedAt} />
             </>
           ) : (
-            <span>End-to-end encrypted audio · powered by ElevenLabs</span>
+            <span>End-to-end encrypted audio · powered by Claude + Kokoro</span>
           )}
         </div>
 

@@ -8,7 +8,7 @@ You are building a small responsive web app for VMOTO.
 - Firebase Authentication
   - Google sign-in
   - Email/password sign-in
-- ElevenLabs voice integration
+- Voice pipeline (100% free): Web Speech API (STT) + Claude (LLM) + Kokoro TTS on Hugging Face Spaces
 - TypeScript
 - Security-first implementation
 
@@ -16,7 +16,7 @@ You are building a small responsive web app for VMOTO.
 Create a clean, modern, responsive interface that:
 1. Lets the user sign in with Firebase
 2. After login, shows a simple VMOTO voice-calling interface
-3. Connects to ElevenLabs for audio/voice response
+3. Uses Web Speech API for speech-to-text, Claude for reasoning, and Kokoro (HF Spaces) for text-to-speech
 4. Looks like a polished voice assistant / calling app
 5. Works well on mobile and desktop
 
@@ -38,7 +38,7 @@ Create a clean, modern, responsive interface that:
 - Protect authenticated routes
 - Redirect unauthenticated users to login
 - Keep the voice flow simple and obvious
-- Prepare the app for ElevenLabs audio exchange
+- Handle turn-based voice exchange (user speaks → app transcribes → Claude replies → Kokoro speaks)
 - Handle loading, success, and error states cleanly
 
 ## Security requirements
@@ -63,7 +63,9 @@ Create a clean, modern, responsive interface that:
 - Authenticated dashboard
 - Voice call screen
 - Firebase auth setup
-- ElevenLabs integration structure
+- Claude API integration (server-side)
+- Kokoro TTS integration via Hugging Face Spaces
+- Web Speech API integration for STT
 - Responsive and production-ready UI
 
 ## Design direction

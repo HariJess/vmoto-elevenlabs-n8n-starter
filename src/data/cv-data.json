@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "name": "RAKOTOARISOA Iandrianina Harijesy",
+    "shortName": "Harijesy",
+    "title": "Développeur Full Stack • Spécialiste IA & Automatisation",
+    "location": "Antananarivo, Madagascar",
+    "contact": {
+      "phone": "+261 38 31 935 43",
+      "email": "rakotoarisoaharijesy@gmail.com",
+      "linkedin": "https://linkedin.com/in/iandrianina-harijesy-rakotoarisoa-90b8a3403",
+      "portfolio": "https://hari-jess.vercel.app"
+    },
+    "yearsOfExperience": 2,
+    "lastUpdated": "2026-08-04",
+    "language": "fr"
+  },
+  "chunks": [
+    {
+      "id": "profile-summary",
+      "category": "profile",
+      "title": "Résumé professionnel",
+      "content": "Harijesy Rakotoarisoa est Développeur Full Stack et AI Specialist Engineer avec plus de 2 ans d'expérience dans la conception et le déploiement de solutions automatisées à fort impact opérationnel. Il est expert en intégration d'agents IA, en architecture de workflows n8n et Make, et en développement d'applications web modernes avec React, Node.js et TypeScript. Sa spécialité est de transformer des processus manuels complexes en systèmes intelligents, autonomes et scalables. Il est basé à Antananarivo, Madagascar."
+    },
+    {
+      "id": "contact-info",
+      "category": "contact",
+      "title": "Informations de contact",
+      "content": "Pour contacter Harijesy Rakotoarisoa : email rakotoarisoaharijesy@gmail.com, téléphone +261 38 31 935 43. Son profil LinkedIn est linkedin.com/in/iandrianina-harijesy-rakotoarisoa-90b8a3403. Son portfolio est disponible sur hari-jess.vercel.app. Il est basé à Antananarivo, Madagascar et travaille en télétravail."
+    },
+    {
+      "id": "exp-independant-2026",
+      "category": "experience",
+      "title": "Expérience actuelle : Développeur Full Stack & Spécialiste IA (Indépendant)",
+      "period": "Janvier 2026 - Aujourd'hui",
+      "company": "Indépendant",
+      "location": "Télétravail",
+      "current": true,
+      "content": "Depuis janvier 2026, Harijesy travaille en tant que Développeur Full Stack et Spécialiste IA indépendant en télétravail. Ses activités principales : réalisation de projets web sur mesure pour des clients PME (SaaS, automatisations), intégration d'API IA comme ChatGPT et Claude pour automatiser la génération de contenu et le support client, développement de workflows n8n pour la synchronisation CRM, l'envoi automatique et le scraping de données."
+    },
+    {
+      "id": "exp-eden-distribution",
+      "category": "experience",
+      "title": "Développeur Full Stack & Spécialiste Automatisation IA chez EDEN DISTRIBUTION",
+      "period": "Juillet 2024 - Décembre 2025",
+      "company": "EDEN DISTRIBUTION",
+      "location": "Antananarivo",
+      "current": false,
+      "content": "De juillet 2024 à décembre 2025, Harijesy a travaillé chez EDEN DISTRIBUTION à Antananarivo comme Développeur Full Stack et Spécialiste Automatisation IA. Ses réalisations principales : conception et déploiement de workflows automatisés avec n8n (synchronisation CRM, APIs tierces, gestion des erreurs et monitoring), intégration d'agents IA (ChatGPT, Claude, Gemini) dans des pipelines métier pour automatiser l'analyse, la génération de contenu et la prise de décision, développement d'interfaces React/TypeScript pour des dashboards opérationnels avec suivi en temps réel, intégration d'APIs REST et webhooks avec manipulation avancée de payloads JSON complexes, administration de bases de données MongoDB, PostgreSQL et MySQL (structuration, diagnostic, gestion des backups), intégration d'outils IoT connectés aux applications web pour l'automatisation de processus physiques, et automatisation de tâches répétitives comme rapports, alertes et migrations."
+    },
+    {
+      "id": "exp-cherry-tech",
+      "category": "experience",
+      "title": "Développeur Web Freelance & Intégrateur d'outils IA chez Cherry Tech & Design",
+      "period": "Novembre 2023 - Mars 2024",
+      "company": "Cherry Tech & Design",
+      "location": "Télétravail",
+      "current": false,
+      "content": "De novembre 2023 à mars 2024, Harijesy a travaillé chez Cherry Tech & Design en télétravail comme Développeur Web Freelance et Intégrateur d'outils IA. Il a livré de manière autonome des projets web complets couvrant l'analyse des besoins, la conception, le développement et la mise en production. Il a intégré des outils CMS, des formulaires intelligents et des connecteurs tiers pour automatiser les processus clients. Il a géré ses projets en totale autonomie, avec documentation et transmission des livrables."
+    },
+    {
+      "id": "exp-quantium-stage",
+      "category": "experience",
+      "title": "Stage Développeur Web chez QUANTIUM TECH",
+      "period": "Juin 2023 - Août 2023",
+      "company": "QUANTIUM TECH",
+      "location": "Antananarivo",
+      "current": false,
+      "content": "De juin 2023 à août 2023, Harijesy a effectué un stage de Développeur Web chez QUANTIUM TECH à Antananarivo. Il a développé le site institutionnel en React.js et intégré le CMS WordPress. Il a également effectué ses premiers travaux d'automatisation de contenu et de gestion de flux de données. Il s'agit de sa première expérience professionnelle formelle."
+    },
+    {
+      "id": "skills-ai-agents",
+      "category": "skills",
+      "title": "Compétences en Agents IA",
+      "content": "Harijesy maîtrise les agents et modèles IA suivants : ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google). Il a des notions de LangChain et pratique le Prompt Engineering. Il est compétent en RAG (Retrieval Augmented Generation) pour construire des systèmes conversationnels basés sur des sources documentaires."
+    },
+    {
+      "id": "skills-automation",
+      "category": "skills",
+      "title": "Compétences en Automatisation",
+      "content": "Harijesy est expert en automatisation avec : n8n (son outil principal), Make (anciennement Integromat), Zapier. Il écrit également des scripts d'automatisation en Node.js, Python et Bash. Il utilise GitHub Actions pour l'automatisation CI/CD. Sa spécialité est la conception de workflows complexes multi-étapes avec gestion d'erreurs et monitoring."
+    },
+    {
+      "id": "skills-fullstack",
+      "category": "skills",
+      "title": "Compétences Développement Full Stack",
+      "content": "En développement web full stack, Harijesy maîtrise : React.js, TypeScript, Node.js, Express.js, Next.js, TailwindCSS et PHP. Il développe aussi bien des interfaces frontend modernes que des backends robustes."
+    },
+    {
+      "id": "skills-apis-data",
+      "category": "skills",
+      "title": "Compétences APIs et Données",
+      "content": "Pour la manipulation d'APIs et de données, Harijesy utilise : REST API, Webhooks, JSON, Postman, Swagger et Axios. Il a une expérience approfondie dans l'intégration et la consommation d'APIs tierces complexes."
+    },
+    {
+      "id": "skills-databases",
+      "category": "skills",
+      "title": "Compétences Bases de données",
+      "content": "Harijesy administre plusieurs types de bases de données : MongoDB (NoSQL), MySQL, PostgreSQL, Firebase. Il utilise également les ORM Prisma et Sequelize pour l'accès aux données en Node.js. Il gère la structuration, le diagnostic et les backups des bases."
+    },
+    {
+      "id": "skills-devops",
+      "category": "skills",
+      "title": "Compétences DevOps",
+      "content": "En DevOps, Harijesy maîtrise : Docker (conteneurisation), PM2 (gestionnaire de processus Node.js), Linux (administration serveur), Git et GitHub Actions (CI/CD). Il peut déployer et maintenir des applications en production."
+    },
+    {
+      "id": "skills-tools",
+      "category": "skills",
+      "title": "Outils collaboratifs",
+      "content": "Pour la gestion de projet et la collaboration, Harijesy utilise : Notion, Jira, Trello. Il a également de l'expérience avec l'intégration de CRM dans les workflows automatisés."
+    },
+    {
+      "id": "skills-languages",
+      "category": "skills",
+      "title": "Langages de programmation",
+      "content": "Harijesy programme en plusieurs langages : JavaScript, TypeScript, Python, PHP, Java et C. Ses langages principaux au quotidien sont JavaScript et TypeScript pour le web, et Python pour l'automatisation et l'IA."
+    },
+    {
+      "id": "education-telecom",
+      "category": "education",
+      "title": "Bac+4 Télécommunication (2021-2024)",
+      "period": "2021 - 2024",
+      "school": "Centre de téléenseignement de Madagascar",
+      "content": "Harijesy a obtenu un Bac+4 en Télécommunication, spécialité Génie des Réseaux et Transmission, au Centre de téléenseignement de Madagascar entre 2021 et 2024. Cette formation lui donne des bases solides en réseaux, protocoles de communication et infrastructure."
+    },
+    {
+      "id": "education-licence-pro",
+      "category": "education",
+      "title": "Licence Pro Informatique de Gestion (depuis 2024)",
+      "period": "Depuis 2024",
+      "school": "Univers Informatique Andravoahangy",
+      "content": "Depuis 2024, Harijesy suit une Licence Professionnelle en Informatique de Gestion à Univers Informatique Andravoahangy. Cette formation complète son profil technique avec des compétences en gestion et systèmes d'information d'entreprise."
+    },
+    {
+      "id": "certification-cybersecurity",
+      "category": "certification",
+      "title": "Certification Cybersécurité - Orange Digital Center",
+      "period": "Novembre 2025",
+      "content": "En novembre 2025, Harijesy a obtenu la certification Introduction à la Cybersécurité délivrée par Orange Digital Center. Elle valide ses connaissances en sécurité informatique de base et bonnes pratiques."
+    },
+    {
+      "id": "certification-42",
+      "category": "certification",
+      "title": "Piscine Langage C - 42 Antananarivo",
+      "period": "Novembre 2023",
+      "content": "En novembre 2023, Harijesy a validé la Piscine Langage C à l'école 42 Antananarivo. La Piscine 42 est une immersion intensive et sélective de programmation en C reconnue mondialement pour son exigence."
+    },
+    {
+      "id": "soft-skills",
+      "category": "qualities",
+      "title": "Qualités personnelles et savoir-être",
+      "content": "Les qualités clés de Harijesy sont : rigueur et sens du détail, autonomie, esprit structuré et logique, curiosité technologique, documentation et transmission (partage de connaissances), et une forte orientation production et résultats. Il est capable de gérer des projets de bout en bout sans supervision."
+    },
+    {
+      "id": "specialties-summary",
+      "category": "specialties",
+      "title": "Spécialités et positionnement",
+      "content": "Harijesy se positionne comme un spécialiste de la transformation de processus manuels en systèmes automatisés intelligents. Ses trois axes majeurs sont : (1) l'intégration d'agents IA comme ChatGPT et Claude dans des workflows métier, (2) l'automatisation via n8n et Make avec des architectures scalables, et (3) le développement d'applications web full stack modernes en React, Next.js et TypeScript. Il cible principalement les PME cherchant à automatiser leurs opérations."
+    },
+    {
+      "id": "availability-work-mode",
+      "category": "work",
+      "title": "Disponibilité et mode de travail",
+      "content": "Harijesy travaille actuellement en tant qu'indépendant depuis janvier 2026 en télétravail. Il est disponible pour des missions freelance à distance. Il a l'habitude du travail autonome, de la gestion de projet de bout en bout et de la collaboration à distance avec des clients internationaux."
+    }
+  ]
+}

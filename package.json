@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@elevenlabs/client": "^1.7.0",
+    "@anthropic-ai/sdk": "^0.115.0",
+    "@gradio/client": "^2.4.0",
     "clsx": "^2.1.1",
     "firebase": "^11.1.0",
     "next": "^15.1.6",
